@@ -1,0 +1,91 @@
+{
+  "architect": {
+    "title": "建筑师: %s",
+    "building": {
+      "label": "%s%s"
+    },
+    "cost": {
+      "compact": "%.4s %d\n",
+      "resource": "%s: %d\n",
+      "free": "免费",
+      "amount": "%d",
+      "hint": "%s: %d"
+    },
+    "status": {
+      "built": "已建造",
+      "unavailable": "无法预订",
+      "requirements": "未满足建造条件",
+      "shortage": "资源不足",
+      "daily_limit": "已达每日建造上限",
+      "ready": "可以建造"
+    },
+    "details": {
+      "title": "{%s}\n%s\n\n%s\n\n建造条件:",
+      "dependency": "\n%s%s",
+      "built": "+ ",
+      "missing": "- ",
+      "none": " 无"
+    },
+    "selection": {
+      "target": "[X] ",
+      "required": "[+] ",
+      "empty": "[ ] "
+    },
+    "footer": {
+      "format": "计划建造: %d. %s",
+      "help": "右键预览建筑",
+      "cycle": "错误：建筑之间存在循环依赖！"
+    },
+    "options": {
+      "format": "[%s] %s",
+      "checked": "X",
+      "unchecked": " ",
+      "confirm": "建造前确认",
+      "shortage": "资源不足时提醒",
+      "complete": "计划完成时提醒",
+      "show_built": "显示已建建筑"
+    },
+    "buttons": {
+      "clear": "清空",
+      "all": "全选",
+      "save": "保存",
+      "cancel": "取消"
+    },
+    "errors": {
+      "cycle": "建筑的前置条件存在循环依赖，请调整计划。"
+    },
+    "daily": {
+      "building_hint": "%s：%s。右键查看市政厅中的建筑预览。",
+      "title": "建筑师：今日建造",
+      "buy": "购买",
+      "buy_hint": "在本城建造推荐的建筑",
+      "buy_all": "全部购买",
+      "cancel_all": "全部取消",
+      "buy_all_hint": "按列表顺序在各城建造，直到资源不足或达到每日建造上限",
+      "cancel_all_hint": "跳过今天剩余的建造项目并关闭窗口，保留建造队列（Esc）。",
+      "town_hint": "%s。右键预览城镇。",
+      "help": "右键点击城镇或建筑可查看预览。可单独购买或一次购买全部。",
+      "complete": "建造计划已完成",
+      "scroll": "滚动城镇列表：鼠标滚轮、上下键、Page Up/Down、Home/End"
+    },
+    "notifications": {
+      "complete": "%s：建造计划已完成。",
+      "shortage": "%s：建造所需的%s不足。",
+      "confirm": "%s：是否建造%s？\n\n%s"
+    },
+    "menu": {
+      "name": "建筑师",
+      "hint": "规划本城的自动建造队列",
+      "description": "选择要建造的建筑，建筑师会自动添加所需的前置建筑。建造时以游戏中的当前价格和建造条件为准。"
+    },
+    "hints": {
+      "building": "%s：%s。左键更改订单，右键预览建筑。",
+      "clear": "清空本城所有建造订单",
+      "all": "预订所有可用建筑及其前置建筑",
+      "save": "保存计划并关闭（Enter）",
+      "cancel": "放弃更改并关闭（Esc）",
+      "scroll": "使用滚轮或上下键逐行滚动建筑列表，Page Up/Down 每次滚动三行。"
+    },
+    "empty": "没有可显示的建筑。可开启显示已建建筑选项。"
+  }
+}

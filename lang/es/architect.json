@@ -1,0 +1,91 @@
+{
+  "architect": {
+    "title": "Arquitecto: %s",
+    "building": {
+      "label": "%s%s"
+    },
+    "cost": {
+      "compact": "%.4s %d\n",
+      "resource": "%s: %d\n",
+      "free": "Gratis",
+      "amount": "%d",
+      "hint": "%s: %d"
+    },
+    "status": {
+      "built": "Construido",
+      "unavailable": "No disponible",
+      "requirements": "Faltan requisitos",
+      "shortage": "Faltan recursos",
+      "daily_limit": "Límite diario alcanzado",
+      "ready": "Listo para construir"
+    },
+    "details": {
+      "title": "{%s}\n%s\n\n%s\n\nRequisitos:",
+      "dependency": "\n%s%s",
+      "built": "+ ",
+      "missing": "- ",
+      "none": " ninguno"
+    },
+    "selection": {
+      "target": "[X] ",
+      "required": "[+] ",
+      "empty": "[ ] "
+    },
+    "footer": {
+      "format": "En el plan: %d. %s",
+      "help": "Clic derecho: vista previa",
+      "cycle": "Error: dependencia circular"
+    },
+    "options": {
+      "format": "[%s] %s",
+      "checked": "X",
+      "unchecked": " ",
+      "confirm": "Confirmar construcción",
+      "shortage": "Avisar si faltan recursos",
+      "complete": "Avisar al terminar el plan",
+      "show_built": "Mostrar lo construido"
+    },
+    "buttons": {
+      "clear": "Borrar",
+      "all": "Todo",
+      "save": "Guardar",
+      "cancel": "Cancelar"
+    },
+    "errors": {
+      "cycle": "Hay un ciclo entre los requisitos. Revisa el plan."
+    },
+    "daily": {
+      "building_hint": "%s: %s. Clic derecho para ver el edificio en el ayuntamiento.",
+      "title": "Arquitecto: obras del día",
+      "buy": "Comprar",
+      "buy_hint": "Construir el edificio propuesto en esta ciudad",
+      "buy_all": "Comprar todo",
+      "cancel_all": "Cancelar todo",
+      "buy_all_hint": "Construir por orden de lista mientras lo permitan los recursos y el límite diario",
+      "cancel_all_hint": "Omitir las obras restantes de hoy y cerrar. Se conservan los planes (Esc).",
+      "town_hint": "%s. Clic derecho para ver la ciudad.",
+      "help": "Clic derecho para ver la ciudad o el edificio. Compra por separado o todo a la vez.",
+      "complete": "Plan completado",
+      "scroll": "Recorrer ciudades: rueda, flechas, Re Pág/Av Pág, Inicio/Fin"
+    },
+    "notifications": {
+      "complete": "%s: plan de construcción completado.",
+      "shortage": "%s: falta este recurso para construir: %s.",
+      "confirm": "%s: ¿construir %s?\n\n%s"
+    },
+    "menu": {
+      "name": "Arquitecto",
+      "hint": "Planificar la construcción automática en esta ciudad",
+      "description": "Elige los edificios. El arquitecto añadirá los requisitos automáticamente. Se aplican los precios y las condiciones actuales del juego."
+    },
+    "hints": {
+      "building": "%s: %s. Clic izquierdo para cambiar el pedido, derecho para ver el edificio.",
+      "clear": "Borrar todos los pedidos de esta ciudad",
+      "all": "Encargar todos los edificios disponibles y sus requisitos",
+      "save": "Guardar el plan y cerrar (Intro)",
+      "cancel": "Cerrar sin guardar (Esc)",
+      "scroll": "Usa la rueda o las flechas para desplazarte por filas. Re Pág/Av Pág mueve tres filas."
+    },
+    "empty": "No hay edificios que mostrar. Puedes activar la vista de edificios construidos."
+  }
+}

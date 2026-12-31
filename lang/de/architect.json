@@ -1,0 +1,91 @@
+{
+  "architect": {
+    "title": "Architekt: %s",
+    "building": {
+      "label": "%s%s"
+    },
+    "cost": {
+      "compact": "%.4s %d\n",
+      "resource": "%s: %d\n",
+      "free": "Kostenlos",
+      "amount": "%d",
+      "hint": "%s: %d"
+    },
+    "status": {
+      "built": "Gebaut",
+      "unavailable": "Nicht verfügbar",
+      "requirements": "Voraussetzungen fehlen",
+      "shortage": "Zu wenig Rohstoffe",
+      "daily_limit": "Baulimit für heute erreicht",
+      "ready": "Baubereit"
+    },
+    "details": {
+      "title": "{%s}\n%s\n\n%s\n\nVoraussetzungen:",
+      "dependency": "\n%s%s",
+      "built": "+ ",
+      "missing": "- ",
+      "none": " keine"
+    },
+    "selection": {
+      "target": "[X] ",
+      "required": "[+] ",
+      "empty": "[ ] "
+    },
+    "footer": {
+      "format": "Geplant: %d. %s",
+      "help": "Rechtsklick: Gebäudevorschau",
+      "cycle": "Fehler: zyklische Abhängigkeit!"
+    },
+    "options": {
+      "format": "[%s] %s",
+      "checked": "X",
+      "unchecked": " ",
+      "confirm": "Bau bestätigen",
+      "shortage": "Rohstoffmangel melden",
+      "complete": "Bauabschluss melden",
+      "show_built": "Gebaute Gebäude zeigen"
+    },
+    "buttons": {
+      "clear": "Leeren",
+      "all": "Alle",
+      "save": "Speichern",
+      "cancel": "Abbrechen"
+    },
+    "errors": {
+      "cycle": "Die Bauvoraussetzungen bilden einen Kreis. Bitte ändere den Plan."
+    },
+    "daily": {
+      "building_hint": "%s: %s. Rechtsklick für die Gebäudevorschau im Rathaus.",
+      "title": "Architekt: Tagesplanung",
+      "buy": "Kaufen",
+      "buy_hint": "Dieses Gebäude in der Stadt errichten",
+      "buy_all": "Alle kaufen",
+      "cancel_all": "Abbrechen",
+      "buy_all_hint": "In der Reihenfolge der Liste bauen, solange Rohstoffe und Tageslimit es erlauben",
+      "cancel_all_hint": "Übrige Bauten heute überspringen und schließen. Baupläne bleiben erhalten (Esc).",
+      "town_hint": "%s. Rechtsklick für die Stadtvorschau.",
+      "help": "Rechtsklick zeigt Stadt oder Gebäude. Einzeln oder alle auf einmal kaufen.",
+      "complete": "Bauplan abgeschlossen",
+      "scroll": "Städte durchblättern: Mausrad, Pfeile, Bild auf/ab, Pos1/Ende"
+    },
+    "notifications": {
+      "complete": "%s: Bauplan abgeschlossen.",
+      "shortage": "%s: Zum Bauen fehlt es an %s.",
+      "confirm": "%s: %s bauen?\n\n%s"
+    },
+    "menu": {
+      "name": "Architekt",
+      "hint": "Bau in dieser Stadt automatisch planen",
+      "description": "Wähle die gewünschten Gebäude. Der Architekt ergänzt alle nötigen Vorbauten. Es gelten die aktuellen Preise und Baubedingungen."
+    },
+    "hints": {
+      "building": "%s: %s. Linksklick ändert den Auftrag, Rechtsklick zeigt das Gebäude.",
+      "clear": "Alle Bauaufträge dieser Stadt löschen",
+      "all": "Alle verfügbaren Gebäude samt Vorbauten einplanen",
+      "save": "Plan speichern und schließen (Enter)",
+      "cancel": "Ohne Speichern schließen (Esc)",
+      "scroll": "Mausrad oder Pfeiltasten zum Blättern. Bild auf/ab bewegt die Liste um drei Zeilen."
+    },
+    "empty": "Keine Gebäude anzuzeigen. Du kannst bereits gebaute Gebäude einblenden."
+  }
+}

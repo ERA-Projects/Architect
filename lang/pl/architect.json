@@ -1,0 +1,91 @@
+{
+  "architect": {
+    "title": "Architekt: %s",
+    "building": {
+      "label": "%s%s"
+    },
+    "cost": {
+      "compact": "%.4s %d\n",
+      "resource": "%s: %d\n",
+      "free": "Bezpłatnie",
+      "amount": "%d",
+      "hint": "%s: %d"
+    },
+    "status": {
+      "built": "Wybudowano",
+      "unavailable": "Niedostępne",
+      "requirements": "Brak wymaganych budynków",
+      "shortage": "Za mało surowców",
+      "daily_limit": "Osiągnięto dzienny limit",
+      "ready": "Można budować"
+    },
+    "details": {
+      "title": "{%s}\n%s\n\n%s\n\nWymagania:",
+      "dependency": "\n%s%s",
+      "built": "+ ",
+      "missing": "- ",
+      "none": " brak"
+    },
+    "selection": {
+      "target": "[X] ",
+      "required": "[+] ",
+      "empty": "[ ] "
+    },
+    "footer": {
+      "format": "W planie: %d. %s",
+      "help": "PPM: podgląd budynku",
+      "cycle": "Błąd: cykl zależności!"
+    },
+    "options": {
+      "format": "[%s] %s",
+      "checked": "X",
+      "unchecked": " ",
+      "confirm": "Potwierdzaj budowę",
+      "shortage": "Powiadom o braku surowców",
+      "complete": "Powiadom o realizacji planu",
+      "show_built": "Pokaż już wybudowane"
+    },
+    "buttons": {
+      "clear": "Wyczyść",
+      "all": "Wszystkie",
+      "save": "Zapisz",
+      "cancel": "Anuluj"
+    },
+    "errors": {
+      "cycle": "Wymagania tworzą cykl. Zmień plan budowy."
+    },
+    "daily": {
+      "building_hint": "%s: %s. PPM: podgląd budynku w ratuszu.",
+      "title": "Architekt: plan na dziś",
+      "buy": "Kup",
+      "buy_hint": "Wznieś proponowany budynek w tym mieście",
+      "buy_all": "Kup wszystko",
+      "cancel_all": "Anuluj wszystko",
+      "buy_all_hint": "Buduj w kolejności z listy, dopóki pozwalają na to surowce i dzienny limit",
+      "cancel_all_hint": "Pomiń pozostałe budowy na dziś i zamknij okno. Plany zostaną zachowane (Esc).",
+      "town_hint": "%s. PPM: podgląd miasta.",
+      "help": "Kliknij miasto lub budynek PPM, aby zobaczyć podgląd. Kupuj osobno lub wszystko naraz.",
+      "complete": "Plan zrealizowany",
+      "scroll": "Przewijanie miast: kółko myszy, strzałki, Page Up/Down, Home/End"
+    },
+    "notifications": {
+      "complete": "%s: plan budowy zrealizowany.",
+      "shortage": "%s: do budowy brakuje surowca: %s.",
+      "confirm": "%s: zbudować %s?\n\n%s"
+    },
+    "menu": {
+      "name": "Architekt",
+      "hint": "Zaplanuj automatyczną budowę w tym mieście",
+      "description": "Wybierz budynki. Architekt automatycznie doda wymagane budowle. Obowiązują bieżące ceny i warunki budowy w grze."
+    },
+    "hints": {
+      "building": "%s: %s. LPM zmienia zamówienie, PPM pokazuje budynek.",
+      "clear": "Usuń wszystkie zlecenia w tym mieście",
+      "all": "Zleć budowę wszystkich dostępnych budynków wraz z wymaganymi obiektami",
+      "save": "Zapisz plan i zamknij (Enter)",
+      "cancel": "Zamknij bez zapisywania (Esc)",
+      "scroll": "Kółko myszy lub strzałki przewijają listę o wiersz, Page Up/Down o trzy wiersze."
+    },
+    "empty": "Brak budynków do wyświetlenia. Możesz włączyć widok wybudowanych obiektów."
+  }
+}
