@@ -1,0 +1,14 @@
+/Backup/
+/DebugMaps/
+*.exp
+*.lib
+*.pdb
+*.obj
+*.ilk
+*.log
+*.map
+*.dbgmap
+/Data/s/script90.*
+/Data/s/arch*.jpg
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,18 @@
+ZVSE2
+
+; Register through GEM's extension point; leave gem_town_menu.erm unchanged.
+!?FU(gem_OnOpenButtonDlg);
+!!VR(savedV1:y):Sv1;
+!!SN:F^GetModuleHandleA^/^Town_BuildingQueuePlanning.era^;
+!!VR(pluginLoaded:y):Sv1;
+!!VRv1:S(savedV1);
+!!FU&(pluginLoaded)=0:E;
+!!CA-1:O?(townOwner:y);
+!!OW:C?(player:y);
+!!FU&(townOwner)<>(player):E;
+!!FU(gem_AddTownButton):P^IBUY30.DEF^/64/30/^%T(architect.menu.name)^/^%T(architect.menu.hint)^/^%T(architect.menu.description)^/(architect_OpenTownPlanner)/0/0/0;
+!!VRv1:S(savedV1);
+
+; GEM executes the selected action after destroying its own menu dialog.
+!?FU(architect_OpenTownPlanner);
+!!SN:F^Town_BuildingQueuePlanning:ShowTownPlanner^/-1;

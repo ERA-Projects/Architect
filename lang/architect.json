@@ -1,0 +1,91 @@
+{
+  "architect": {
+    "title": "Architect: %s",
+    "building": {
+      "label": "%s%s"
+    },
+    "cost": {
+      "compact": "%.4s %d\n",
+      "resource": "%s: %d\n",
+      "free": "Free",
+      "amount": "%d",
+      "hint": "%s: %d"
+    },
+    "status": {
+      "built": "Built",
+      "unavailable": "Cannot be ordered",
+      "requirements": "Requirements not met",
+      "shortage": "Not enough resources",
+      "daily_limit": "Daily building limit reached",
+      "ready": "Ready to build"
+    },
+    "details": {
+      "title": "{%s}\n%s\n\n%s\n\nRequirements:",
+      "dependency": "\n%s%s",
+      "built": "+ ",
+      "missing": "- ",
+      "none": " none"
+    },
+    "selection": {
+      "target": "[X] ",
+      "required": "[+] ",
+      "empty": "[ ] "
+    },
+    "footer": {
+      "format": "Planned: %d. %s",
+      "help": "Right-click: building preview",
+      "cycle": "Error: dependency cycle!"
+    },
+    "options": {
+      "format": "[%s] %s",
+      "checked": "X",
+      "unchecked": " ",
+      "confirm": "Confirm construction",
+      "shortage": "Resource shortage notices",
+      "complete": "Plan completion notices",
+      "show_built": "Show built buildings"
+    },
+    "buttons": {
+      "clear": "Clear",
+      "all": "All",
+      "save": "Save",
+      "cancel": "Cancel"
+    },
+    "errors": {
+      "cycle": "The requirements contain a cycle. Please revise the plan."
+    },
+    "daily": {
+      "building_hint": "%s: %s. Right-click: townhall building preview.",
+      "title": "Architect: daily construction",
+      "buy": "Buy",
+      "buy_hint": "Build the offered building in this town",
+      "buy_all": "Buy all",
+      "cancel_all": "Cancel all",
+      "buy_all_hint": "Build in all listed towns, in list order, while resources and daily limits allow",
+      "cancel_all_hint": "Skip remaining construction today and close. Saved queues are kept (Escape).",
+      "town_hint": "%s. Right-click: town preview.",
+      "help": "Right-click a town or building for its preview. Buy buildings individually or all at once.",
+      "complete": "Construction plan complete",
+      "scroll": "Scroll towns: mouse wheel, Up/Down, Page Up/Page Down, Home/End"
+    },
+    "notifications": {
+      "complete": "%s: the construction plan is complete.",
+      "shortage": "%s: not enough %s for construction.",
+      "confirm": "%s: build %s?\n\n%s"
+    },
+    "menu": {
+      "name": "Architect",
+      "hint": "Plan automatic construction in this town",
+      "description": "Choose buildings for the architect. Their requirements will be added automatically. Construction uses the current prices and availability in the game."
+    },
+    "hints": {
+      "building": "%s: %s. Left-click to change the order, right-click for building preview.",
+      "clear": "Clear all orders in this town",
+      "all": "Order all available buildings and their requirements",
+      "save": "Save the plan and close (Enter)",
+      "cancel": "Close without saving changes (Escape)",
+      "scroll": "Scroll buildings by rows. Mouse wheel or Up/Down; Page Up/Down moves three rows."
+    },
+    "empty": "No buildings to display. You can enable showing built buildings."
+  }
+}
