@@ -45,5 +45,7 @@
         }
     },
     "homepage": "https://github.com/ERA-Projects/Architect",
-    "icon.file": "crane.png"
+    "icon": {
+        "file": "crane.png"
+    }
 }
