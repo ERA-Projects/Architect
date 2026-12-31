@@ -1,51 +1,48 @@
 {
-  "caption": {
-    "en_US": "Architect",
-    "ru_RU": "Архитектор",
-    "ua_UA": "Архітектор",
-    "uk_UA": "Архітектор",
-    "pl_PL": "Architekt",
-    "de_DE": "Architekt",
-    "es_ES": "Arquitecto",
-    "Cn_Simp": "建筑师",
-    "zh_CN": "建筑师"
-  },
-  "platform": "era",
-  "info_version": "1.0",
-  "mod_version": "1.0.0",
-  "priority": 0,
-  "category": "gameplay",
-  "compatibility": {
-    "class": "default",
-    "requires": [
-      "Era Erm Framework",
-      "Game Enhancement Mod"
-    ]
-  },
-  "description": {
-    "full": {
-      "en_US": "README.md",
-      "ru_RU": "README_ru.md",
-      "ua_UA": "README_ua.md",
-      "uk_UA": "README_ua.md",
-      "pl_PL": "README_pl.md",
-      "de_DE": "README_de.md",
-      "es_ES": "README_es.md",
-      "Cn_Simp": "README_zn.md",
-      "zh_CN": "README_zn.md"
+    "caption": {
+        "en_US": "Architect",
+        "ru_RU": "Архитектор",
+        "ua_UA": "Архітектор",
+        "uk_UA": "Архітектор",
+        "pl_PL": "Architekt",
+        "de_DE": "Architekt",
+        "es_ES": "Arquitecto",
+        "Cn_Simp": "建筑师",
+        "zh_CN": "建筑师"
     },
-    "short": {
-      "en_US": "Plan construction in each town. Pick the buildings you want and the architect adds the prerequisites. Review the cost each day before spending resources.",
-      "ru_RU": "Планируйте строительство в каждом городе. Выберите нужные здания, и архитектор добавит недостающие постройки. Каждый день можно проверить стоимость перед покупкой.",
-      "ua_UA": "Плануйте будівництво в кожному місті. Виберіть споруди, й архітектор додасть потрібні для них будівлі. Щодня можна перевірити вартість перед купівлею.",
-      "uk_UA": "Плануйте будівництво в кожному місті. Виберіть споруди, й архітектор додасть потрібні для них будівлі. Щодня можна перевірити вартість перед купівлею.",
-      "pl_PL": "Zaplanuj budowę w każdym mieście. Wybierz budynki, a architekt doda wymagane obiekty. Codziennie możesz sprawdzić koszt przed zakupem.",
-      "de_DE": "Plane den Bau in jeder Stadt. Wähle die Gebäude aus, und der Architekt ergänzt die nötigen Vorbauten. Prüfe jeden Tag die Kosten vor dem Kauf.",
-      "es_ES": "Planifica las obras de cada ciudad. Elige los edificios y el arquitecto añadirá los requisitos. Revisa el coste cada día antes de comprar.",
-      "Cn_Simp": "为每座城镇制定建造计划。选好建筑后，建筑师会自动补齐前置建筑。每天购买前都可以核对费用。",
-      "zh_CN": "为每座城镇制定建造计划。选好建筑后，建筑师会自动补齐前置建筑。每天购买前都可以核对费用。"
-    }
-  },
-  "homepage": "https://github.com/ERA-Projects/Architect",
-  "icon":"crane.png"
+    "platform": "era",
+    "info_version": "1.0",
+    "mod_version": "1.0.0",
+    "priority": 0,
+    "category": "gameplay",
+    "compatibility": {
+        "class": "default",
+        "requires": ["Era Erm Framework", "Game Enhancement Mod"]
+    },
+    "description": {
+        "full": {
+            "en_US": "README.md",
+            "ru_RU": "README_ru.md",
+            "ua_UA": "README_ua.md",
+            "uk_UA": "README_ua.md",
+            "pl_PL": "README_pl.md",
+            "de_DE": "README_de.md",
+            "es_ES": "README_es.md",
+            "Cn_Simp": "README_zn.md",
+            "zh_CN": "README_zn.md"
+        },
+        "short": {
+            "en_US": "Plan construction in each town. Pick the buildings you want and the architect adds the prerequisites. Review the cost each day before spending resources.",
+            "ru_RU": "Планируйте строительство в каждом городе. Выберите нужные здания, и архитектор добавит недостающие постройки. Каждый день можно проверить стоимость перед покупкой.",
+            "ua_UA": "Плануйте будівництво в кожному місті. Виберіть споруди, й архітектор додасть потрібні для них будівлі. Щодня можна перевірити вартість перед купівлею.",
+            "uk_UA": "Плануйте будівництво в кожному місті. Виберіть споруди, й архітектор додасть потрібні для них будівлі. Щодня можна перевірити вартість перед купівлею.",
+            "pl_PL": "Zaplanuj budowę w każdym mieście. Wybierz budynki, a architekt doda wymagane obiekty. Codziennie możesz sprawdzić koszt przed zakupem.",
+            "de_DE": "Plane den Bau in jeder Stadt. Wähle die Gebäude aus, und der Architekt ergänzt die nötigen Vorbauten. Prüfe jeden Tag die Kosten vor dem Kauf.",
+            "es_ES": "Planifica las obras de cada ciudad. Elige los edificios y el arquitecto añadirá los requisitos. Revisa el coste cada día antes de comprar.",
+            "Cn_Simp": "为每座城镇制定建造计划。选好建筑后，建筑师会自动补齐前置建筑。每天购买前都可以核对费用。",
+            "zh_CN": "为每座城镇制定建造计划。选好建筑后，建筑师会自动补齐前置建筑。每天购买前都可以核对费用。"
+        }
+    },
+    "homepage": "https://github.com/ERA-Projects/Architect",
+    "icon": "crane.png"
 }
