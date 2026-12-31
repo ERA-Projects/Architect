@@ -46,5 +46,6 @@
       "zh_CN": "为每座城镇制定建造计划。选好建筑后，建筑师会自动补齐前置建筑。每天购买前都可以核对费用。"
     }
   },
-  "homepage": "https://github.com/ERA-Projects/Architect"
+  "homepage": "https://github.com/ERA-Projects/Architect",
+  "icon":"crane.png"
 }

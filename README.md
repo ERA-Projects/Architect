@@ -17,3 +17,6 @@ Buy one building at a time or choose **Buy all** to build in list order while re
 ## Installation
 
 Copy the folder containing `mod.json` to `Mods/Architect`. Enable ERA Erm Framework, Game Enhancement Mod and Architect in the ERA mod manager.
+
+## Credits
+Mod icon ["Crane"](https://game-icons.net) by **Delapouite** via [Game-icons.net](https://game-icons.net) ([CC BY 3.0](https://creativecommons.org)).
